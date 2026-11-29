@@ -10772,20 +10772,6 @@
     },
     {
       "type": "camera",
-      "x": 3672.583333333333,
-      "y": 3025.773809523809,
-      "angle": 90,
-      "has_keycard": false
-    },
-    {
-      "type": "camera",
-      "x": 2764.25,
-      "y": 3027.4404761904757,
-      "angle": 90,
-      "has_keycard": false
-    },
-    {
-      "type": "camera",
       "x": 2527.5833333333335,
       "y": 2772.4404761904757,
       "angle": 90,
@@ -10811,6 +10797,20 @@
       "y": 3064.0,
       "angle": 180,
       "has_keycard": true
+    },
+    {
+      "type": "camera",
+      "x": 2589.111111111111,
+      "y": 3026.8055555555557,
+      "angle": 90,
+      "has_keycard": false
+    },
+    {
+      "type": "camera",
+      "x": 3874.6666666666665,
+      "y": 3027.9166666666665,
+      "angle": 90,
+      "has_keycard": false
     }
   ],
   "doors": [

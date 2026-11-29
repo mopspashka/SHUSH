@@ -250,8 +250,6 @@ class Level:
         )
 
         for door in candidates:
-
-            # Opening
             if door['locked']:
                 if door.get('requires_keycard', False) and not has_keycard:
                     continue
@@ -260,7 +258,6 @@ class Level:
                     self.walls.remove(door['rect'])
                 return True
 
-            # Closing (only if no one stands in doorway)
             else:
                 if any(door['rect'].colliderect(b) for b in blockers):
                     continue

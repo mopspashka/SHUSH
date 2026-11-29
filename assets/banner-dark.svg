@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="196" viewBox="0 0 960 196" role="img" aria-label="SHUSH — 2D Top-Down Stealth Heist Game">
+  <defs>
+    <pattern id="shGridDark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#161A24" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Blueprint Backdrop -->
+  <rect x="1" y="1" width="958" height="194" rx="12" fill="#0A0B0F" stroke="#262A36" stroke-width="1.2"/>
+  <rect x="2" y="2" width="956" height="192" rx="11" fill="url(#shGridDark)"/>
+
+  <!-- Top Red Security Bar -->
+  <rect x="28" y="22" width="904" height="2" fill="#FF3232" fill-opacity="0.35"/>
+  <circle cx="28" cy="23" r="3.5" fill="#FF3232"/>
+  <circle cx="932" cy="23" r="3.5" fill="#FF3232"/>
+
+  <!-- Left Tactical Floorplan Schematic -->
+  <rect x="28" y="42" width="136" height="126" rx="10" fill="#10131C" stroke="#2D3343" stroke-width="1.2"/>
+  <!-- Walls -->
+  <path d="M 46 60 H 146 V 150 H 46 Z" fill="none" stroke="#475569" stroke-width="3"/>
+  <path d="M 46 105 H 88 M 114 105 H 146" fill="none" stroke="#475569" stroke-width="3"/>
+  <!-- Vision Cone -->
+  <path d="M 118 78 L 62 66 L 62 92 Z" fill="#FACC15" fill-opacity="0.22" stroke="#FACC15" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="121" cy="78" r="5" fill="#FF3232"/>
+  <!-- Laser Beam -->
+  <line x1="50" y1="132" x2="142" y2="132" stroke="#FF3232" stroke-width="2" stroke-dasharray="6 3"/>
+  <!-- Thief Marker -->
+  <circle cx="64" cy="132" r="5" fill="#78DCFF"/>
+
+  <!-- Center Title & Copy -->
+  <text x="190" y="64" fill="#FF5555" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="2">STEALTH HEIST · 2D TOP-DOWN · PYTHON</text>
+  <text x="190" y="106" fill="#F8FAFC" font-family="'Segoe UI', Impact, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="2">SHUSH</text>
+  <text x="190" y="134" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5">Evade vision cones &amp; lasers, steal loot, outrun SWAT.</text>
+
+  <!-- Bottom Feature Pills -->
+  <rect x="190" y="148" width="112" height="24" rx="5" fill="#1E1B24" stroke="#FF3232" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="246" y="164" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, Consolas, monospace" font-size="11">10 LEVELS</text>
+
+  <rect x="312" y="148" width="136" height="24" rx="5" fill="#1A1D26" stroke="#FACC15" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="380" y="164" text-anchor="middle" fill="#FDE047" font-family="ui-monospace, Consolas, monospace" font-size="11">45s PANIC / SWAT</text>
+
+  <rect x="458" y="148" width="136" height="24" rx="5" fill="#13212C" stroke="#78DCFF" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="526" y="164" text-anchor="middle" fill="#78DCFF" font-family="ui-monospace, Consolas, monospace" font-size="11">KEYCARD STEALTH</text>
+
+  <rect x="604" y="148" width="136" height="24" rx="5" fill="#181C24" stroke="#64748B" stroke-opacity="0.6" stroke-width="1"/>
+  <text x="672" y="164" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="11">LEVEL EDITOR</text>
+
+  <!-- Right Spec Box -->
+  <rect x="762" y="42" width="170" height="126" rx="10" fill="#10131C" stroke="#262A36" stroke-width="1"/>
+  <text x="778" y="66" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="10.5" letter-spacing="1">RUNTIME</text>
+  <text x="778" y="90" fill="#F8FAFC" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600">Python 3 + Pygame</text>
+  <text x="778" y="114" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">1760×960 · 60 FPS</text>
+  <text x="778" y="136" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">JSON level maps</text>
+  <text x="778" y="156" fill="#FF6B6B" font-family="ui-monospace, Consolas, monospace" font-size="11">main.py / editor.py</text>
+</svg>
