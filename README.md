@@ -20,7 +20,15 @@
 <a id="en"></a>
 A 2D top-down stealth heist game built with Python and Pygame, paired with an integrated JSON level editor. Sneak past patrol cones, surveillance cameras, and pulsing lasers, manage stamina and loot weight, pickpocket keycards, and extract before SWAT arrives.
 
-<!-- TODO: добавить скриншоты игровых уровней, конусов зрения охраны и редактора -->
+### Screenshots
+
+| Level 1 | Level 2 |
+| :---: | :---: |
+| ![SHUSH Level 1](assets/screenshots/level-1.jpg) | ![SHUSH Level 2](assets/screenshots/level-2.jpg) |
+
+| Custom level | Hiding in cover |
+| :---: | :---: |
+| ![SHUSH Custom level](assets/screenshots/custom-level.jpg) | ![SHUSH Hiding in cover](assets/screenshots/hiding.jpg) |
 
 ### Gameplay Systems
 
@@ -82,7 +90,15 @@ python src/editor.py
 <a id="ru"></a>
 2D стелс-экшен с видом сверху на Python и Pygame со встроенным редактором карт. Обходите конусы зрения охраны, камеры и импульсные лазеры, контролируйте шум, выносливость и вес добычи, крадите ключ-карты и успейте уйти до прибытия спецназа.
 
-<!-- TODO: добавить скриншоты игровых уровней, конусов зрения охраны и редактора -->
+### Скриншоты
+
+| Уровень 1 | Уровень 2 |
+| :---: | :---: |
+| ![SHUSH Уровень 1](assets/screenshots/level-1.jpg) | ![SHUSH Уровень 2](assets/screenshots/level-2.jpg) |
+
+| Собственный уровень | Персонаж прячется в укрытии |
+| :---: | :---: |
+| ![SHUSH Собственный уровень](assets/screenshots/custom-level.jpg) | ![SHUSH Персонаж прячется](assets/screenshots/hiding.jpg) |
 
 ### Игровые механики
 
